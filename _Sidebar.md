@@ -2,7 +2,7 @@
 * File Path
 * [Power Curve Minimum Count](https://github.com/peterdougstuart/PCWG/wiki/Power-Curve-Minimum-Count)
 * Power Curve Mode
-* Power Curve Padding mode.
+* [Power Curve Padding Mode](https://github.com/peterdougstuart/PCWG/wiki/Power-Curve-Padding-Mode)
 * Power Curve Bins
 * Inner Range Settings
 * Turbine Settings
