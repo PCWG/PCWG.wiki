@@ -30,7 +30,7 @@ See http://www.pcwg.org for more information.
 * REWS Settings
 * Calibration Settings
 * Exclusions
-* Filters
+* [Filters](https://github.com/peterdougstuart/PCWG/wiki/Filtering)
 
 ## Tool Concepts
 * Inner Range
