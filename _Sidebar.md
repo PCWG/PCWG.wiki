@@ -21,4 +21,4 @@
 * REWS Settings
 * Calibration Settings
 * Exclusions
-* Filters
+* [Filters](https://github.com/peterdougstuart/PCWG/wiki/Filtering)
