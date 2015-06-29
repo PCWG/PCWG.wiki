@@ -1,5 +1,3 @@
-# Power Curve Padding Mode
-
 The power curve padding mode describes how to extrapolate measurement to bins that have not reached the [Power Curve Minimum Count](https://github.com/peterdougstuart/PCWG/wiki/Power-Curve-Minimum-Count).
 
 There are 4 Options:
