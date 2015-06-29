@@ -1,3 +1,10 @@
+# Filtering using the GUI
+
+to be completed...
+
+
+# Filtering through XMLs
+
 To apply filters to your data a simple filter node can be added to the configuration xml.
 
 To filter timestamps when the shear exponent is above 0.2:
