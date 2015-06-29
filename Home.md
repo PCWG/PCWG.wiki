@@ -1,3 +1,5 @@
+![PCWG](http://www.pcwg.org/images/logo_big.png)
+
 # PCWG Analysis Tool Wiki 
 
 This wiki will provide further information and detail to the settings of the PCWG analysis tool.
