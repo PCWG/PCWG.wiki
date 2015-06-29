@@ -6,6 +6,7 @@ This wiki will provide further information and detail to the settings of the PCW
 
 See http://www.pcwg.org for more information.
 
+## Tool Settings
 ### Analysis Configuration
 * File Path
 * [Power Curve Minimum Count](https://github.com/peterdougstuart/PCWG/wiki/Power-Curve-Minimum-Count)
@@ -30,3 +31,9 @@ See http://www.pcwg.org for more information.
 * Calibration Settings
 * Exclusions
 * Filters
+
+## Tool Concepts
+* Inner Range
+* Hub Delta
+* Anonymous Power Curve
+* Power Deviation Matrix
