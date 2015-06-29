@@ -4,7 +4,7 @@ See http://www.pcwg.org for more information.
 
 ### Analysis Configuration
 * File Path
-* Power Curve Minimum Count
+* [Power Curve Minimum Count](https://github.com/peterdougstuart/PCWG/wiki/Power-Curve-Minimum-Count)
 * Power Curve Mode
 * Power Curve Padding mode.
 * Power Curve Bins
@@ -15,7 +15,7 @@ See http://www.pcwg.org for more information.
 * Advanced Settings
 
 ### Dataset Configuration
-* File PAth
+* File Path
 * Name
 * Start/End Date
 * Hub Wind Speed Mode
