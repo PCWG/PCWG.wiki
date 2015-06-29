@@ -1,0 +1,28 @@
+This wiki will provide further information and detail to the settings of the PCWG analysis tool.
+
+See http://www.pcwg.org for more information.
+
+### Analysis Configuration
+* File Path
+* Power Curve Minimum Count
+* Power Curve Mode
+* Power Curve Padding mode.
+* Power Curve Bins
+* Inner Range Settings
+* Turbine Settings
+* Specified Power Curve
+* Correction Settings
+* Advanced Settings
+
+### Dataset Configuration
+* File PAth
+* Name
+* Start/End Date
+* Hub Wind Speed Mode
+* Calibration Method
+* Density Mode
+* Shear Measurements
+* REWS Settings
+* Calibration Settings
+* Exclusions
+* Filters
