@@ -8,6 +8,13 @@ This wiki will provide further information and detail to the settings of the PCW
 
 See http://www.pcwg.org for more information.
 
+## Tool Concepts
+* [Inner/Outer Range](https://github.com/peterdougstuart/PCWG/wiki/Inner-Outer-Range)
+* Hub Delta
+* Anonymous Power Curve
+* Power Deviation Matrix
+
+
 ## Tool Settings
 ### Analysis Configuration
 * File Path
@@ -33,9 +40,3 @@ See http://www.pcwg.org for more information.
 * Calibration Settings
 * Exclusions
 * [Filters](https://github.com/peterdougstuart/PCWG/wiki/Filtering)
-
-## Tool Concepts
-* Inner Range
-* Hub Delta
-* Anonymous Power Curve
-* Power Deviation Matrix
