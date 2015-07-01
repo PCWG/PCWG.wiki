@@ -1,7 +1,10 @@
 ## Useful Links
 * [PCWG.org](http://www.pcwg.org/)
-* [PCWG Analysis Tool Code](https://github.com/peterdougstuart/PCWG)
-* [Tool Help Files](https://github.com/peterdougstuart/PCWG/wiki)
+
+PCWG Analysis Tool (PCWG-AT):
+* [Download Executable](https://sourceforge.net/projects/pcwg/files)
+* [Source Code](https://github.com/peterdougstuart/PCWG)
+* [Help Files](https://github.com/peterdougstuart/PCWG/wiki)
 
 ### Analysis Configuration
 * File Path
