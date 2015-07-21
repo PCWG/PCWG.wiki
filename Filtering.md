@@ -58,9 +58,9 @@ For example, to filter timestamps when [Power] < 0 AND 14.5 < [Wind speed] <= 20
 		</Clause>
 		<Clause>
 			<DataColumn>Hub Wind Speed</DataColumn>
-			<FilterType>Between</FilterType>
+			<FilterType>Above</FilterType>
 			<Inclusive>0</Inclusive>
-			<FilterValue>14.5,20.000001</FilterValue>					
+			<FilterValue>20.000001</FilterValue>					
 		</Clause>	
 	</Clauses>
 </Filter>
