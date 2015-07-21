@@ -47,9 +47,9 @@ For example, to filter timestamps when [Power] < 0 AND 14.5 < [Wind speed] <= 20
 
 ```xml
 <Filter>			
-	<Active>1</Active>
-	<Relationship>
-		<Conjunction>AND</Conjunction>
+	<Active>1</Active>	
+	<Conjunction>AND</Conjunction>
+	<Clauses>
 		<Clause>
 			<DataColumn>Actual Power</DataColumn>
 			<FilterType>Below</FilterType>
@@ -62,7 +62,7 @@ For example, to filter timestamps when [Power] < 0 AND 14.5 < [Wind speed] <= 20
 			<Inclusive>0</Inclusive>
 			<FilterValue>14.5,20.000001</FilterValue>					
 		</Clause>	
-	</Relationship>
+	</Clauses>
 </Filter>
 ```	
 
