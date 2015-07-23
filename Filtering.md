@@ -32,11 +32,11 @@ For example, to apply the filter [Turbulence] > â€œWS_stddev/(0.75*WSmean+5.6)â€
 	<FilterValue>
 		<ColumnFactor>
 			<ColumnName>Mast1_60m_StdDeviation</ColumnName>
-			<A>1</A><B>0</B><C>-1</C>
+			<A>1</A><B>0</B><C>1</C>
 		</ColumnFactor>	
 		<ColumnFactor>
 			<ColumnName>Mast1_60m_WindSpeed</ColumnName>
-			<A>0.75</A><B>5.6</B><C>1</C>
+			<A>0.75</A><B>5.6</B><C>-1</C>
 		</ColumnFactor>	
 	</FilterValue>	
 </Filter>
