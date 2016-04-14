@@ -2,7 +2,7 @@
 * [PCWG.org](http://www.pcwg.org/)
 
 PCWG Analysis Tool (PCWG-AT):
-* [Download Executable](https://sourceforge.net/projects/pcwg/files)
+* [Download Executable](https://github.com/peterdougstuart/PCWG/releases)
 * [Source Code](https://github.com/peterdougstuart/PCWG)
 * [Help Files](https://github.com/peterdougstuart/PCWG/wiki)
 
