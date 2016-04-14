@@ -5,6 +5,7 @@ PCWG Analysis Tool (PCWG-AT):
 * [Download Executable](https://github.com/peterdougstuart/PCWG/releases)
 * [Source Code](https://github.com/peterdougstuart/PCWG)
 * [Help Files](https://github.com/peterdougstuart/PCWG/wiki)
+* [Dataset Configuration Screencast Demo](https://www.youtube.com/watch?v=ahAw4LtOEdY&feature=youtu.be)
 
 ### Analysis Configuration
 * File Path
