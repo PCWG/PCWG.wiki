@@ -18,6 +18,7 @@ PCWG Analysis Tool (PCWG-AT):
 * [Specified Power Curve](https://github.com/peterdougstuart/PCWG/wiki/Specified-Power-Curve)
 * [Correction Settings](https://github.com/peterdougstuart/PCWG/wiki/Correction-Settings)
 * [Advanced Settings](https://github.com/peterdougstuart/PCWG/wiki/Advanced-Settings)
+* [AEP Calculation](https://github.com/peterdougstuart/PCWG/wiki/AEP)
 
 ### Dataset Configuration
 * File Path
